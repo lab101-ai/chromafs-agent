@@ -1,0 +1,25 @@
+{
+  "name": "chromafs-agent",
+  "version": "1.0.0",
+  "description": "Virtual filesystem over Chroma for Claude — explore documentation with UNIX commands",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "tsx src/test-fs.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest",
+    "@anthropic-ai/sdk": "^0.82.0",
+    "chromadb": "latest",
+    "dotenv": "latest",
+    "just-bash": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "latest",
+    "typescript": "^5.0.0"
+  }
+}
